@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: pdf-form-unlocker
+Version: 0.1.0
+Summary: Unlock and normalize editable AcroForm fields in PDF forms.
+Requires-Python: >=3.10
+Requires-Dist: cryptography>=3.1
+Requires-Dist: pypdf>=6.0

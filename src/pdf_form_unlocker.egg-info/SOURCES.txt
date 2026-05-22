@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/pdf_form_unlocker/__init__.py
+src/pdf_form_unlocker/cli.py
+src/pdf_form_unlocker/processor.py
+src/pdf_form_unlocker.egg-info/PKG-INFO
+src/pdf_form_unlocker.egg-info/SOURCES.txt
+src/pdf_form_unlocker.egg-info/dependency_links.txt
+src/pdf_form_unlocker.egg-info/entry_points.txt
+src/pdf_form_unlocker.egg-info/requires.txt
+src/pdf_form_unlocker.egg-info/top_level.txt
+tests/test_processor.py
